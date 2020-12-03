@@ -1,0 +1,1 @@
+Hope everybody is enjoying the the holiday update so far. Css features have been added for a better look including new font and decoration exclusive for the holidays and other bug fixes. Were also updating the catalog with more exclusive holiday stickers for download. Thanks for using Tōku this season.
