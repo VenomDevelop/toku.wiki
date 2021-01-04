@@ -1,0 +1,1 @@
+A news page has been added to Tōku, were not really sure what we are gonna do with the news page. It's not been decided if it is for news or for update info. This page will be updated later on when the feature is available. If this feature is discontinued we will most likely recycle it for another page. 
